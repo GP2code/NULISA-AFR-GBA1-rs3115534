@@ -12,7 +12,7 @@
 
 ## Summary
 This is the online repository for the manuscript *"NULISA proteomics confirms GBA1 rs3115534 as an African ancestry protein quantitative trait locus"*.
-We measured plasma GCase (GBA1) with the NULISA Neuro220 panel in three West African cohorts (TraPCAf, IPDGCAF-NG and Nigeria-PD; 959 individuals after QC). We tested whether rs3115534 genotype is associated with GCase protein level in each cohort (pQTL) and combined the cohorts in a fixed-effects meta-analysis. Each rs3115534-G risk allele lowers GCase by about 12%.
+We measured plasma GCase (GBA1) with the NULISA Neuro220 panel in three West African cohorts (TraPCAf, IPDGCAF-NG and Nigeria-PD). We tested whether rs3115534 genotype is associated with GCase protein level in each cohort (pQTL) and combined the cohorts in a fixed-effects meta-analysis. Each rs3115534-G risk allele lowers GCase by about 12%.
 
 ### Data statement
 - Data used in this project come from the Global Parkinson's Genetics Program (GP2) release 13 ([DOI 10.5281/zenodo.24689857](https://doi.org/10.5281/zenodo.24689857)), together with NULISA Neuro220 plasma proteomic data.
