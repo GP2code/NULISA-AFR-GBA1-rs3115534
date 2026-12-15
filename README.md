@@ -6,7 +6,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
 
-**Lead Author(s):** [![Author: @pilaralv](https://img.shields.io/badge/Author-%40pilaralv-181717?logo=github)](https://github.com/pilaralv) [[Author: @meliseedwards](https://img.shields.io/badge/Author-%40meliseedwards-181717?logo=github)](https://github.com/meliseedwards)
+**Lead Author(s):** [![Author: @pilaralv](https://img.shields.io/badge/Author-%40pilaralv-181717?logo=github)](https://github.com/pilaralv) [![Author: @meliseedwards](https://img.shields.io/badge/Author-%40meliseedwards-181717?logo=github)](https://github.com/meliseedwards)
 
 **Last updated:** December 2026
 
