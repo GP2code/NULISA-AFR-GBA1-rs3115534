@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) 
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25257374.svg)](https://doi.org/10.5281/zenodo.25257374)
 
 **Lead Author(s):** [![Author: @pilaralv](https://img.shields.io/badge/Author-%40pilaralv-181717?logo=github)](https://github.com/pilaralv) [![Author: @meliseedwards](https://img.shields.io/badge/Author-%40meliseedwards-181717?logo=github)](https://github.com/meliseedwards)
 
